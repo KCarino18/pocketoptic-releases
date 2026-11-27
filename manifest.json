@@ -1,0 +1,9 @@
+{
+  "version": "0.1.8",
+  "channel": "stable",
+  "signature": null,
+  "minOs": "windows11",
+  "packageSha256": "e85c76a28e17b06a5a8e2be7fbb51e68c58a50f1055c8e6e4f9df65c300a3001",
+  "packageUrl": "https://github.com/KCarino18/pocketoptic-releases/releases/download/v0.1.8/PocketOpticSetup.exe",
+  "gumroadUrl": "https://kclabs.gumroad.com/l/pocketoptic"
+}
